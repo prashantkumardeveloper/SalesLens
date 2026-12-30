@@ -6,6 +6,7 @@
 
 **An interactive, enterprise-grade retail Business Intelligence (BI) reporting platform built with React, TypeScript, Tailwind CSS, and Recharts.**
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://saleslens-ecru.vercel.app)
 [![React](https://img.shields.io/badge/React-18.3-2563EB?style=for-the-badge&logo=react&logoColor=white)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7-1D4ED8?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-6%2B-4F46E5?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
@@ -23,6 +24,16 @@
 **SalesLens** simulates a real-world Business Analyst and Executive BI reporting system—inspired by modern Power BI, Tableau, and enterprise SaaS analytics interfaces. It transforms raw retail order records into live KPI scorecards, multi-dimensional visualizations, customer retention cohorts, searchable order ledgers, and dynamically computed management recommendations.
 
 All calculations, chart aggregations, and business insights execute client-side directly from the active dataset (or any user-uploaded CSV file), with zero external API keys or backend dependencies.
+
+---
+
+## Live Demo
+
+SalesLens is deployed and publicly accessible on Vercel:
+
+- **Live Application:** [https://saleslens-ecru.vercel.app](https://saleslens-ecru.vercel.app)
+
+Explore the interactive KPI scorecards, multi-dimensional filters, CSV upload/export, and dynamic business recommendations directly in your browser.
 
 ---
 
